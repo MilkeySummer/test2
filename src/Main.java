@@ -22,7 +22,7 @@ public class Main {
         String[] words = name.trim().split(" ");
         sortByLength(words);
         String result = "";
-        for (int i = 0; i < words.length; i++) {
+        for (int i = 0; i < words.length; i++) {sasas
             String str = words[i];
             char firstChar = str.charAt(0);
             if (!Character.isUpperCase(firstChar)) {
